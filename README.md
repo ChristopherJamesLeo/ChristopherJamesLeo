@@ -139,22 +139,17 @@ npx reduxapi make:offline Order -u https://api.example.com
 
 #### Languages :
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,php,py,go,dart" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=javascript,php,py,go" alt="Languages" />
 </p>
 
 #### Frontend :
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,redux,nextjs,tailwind,bootstrap,vue" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap" alt="Frontend" />
 </p>
 
 #### Backend :
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,fastapi,go,nodejs" alt="Backend" />
-</p>
-
-#### Mobile :
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,flutter" alt="Mobile" />
+  <img src="https://skillicons.dev/icons?i=laravel,fastapi,go" alt="Backend" />
 </p>
 
 #### Databases & Cache :
@@ -164,7 +159,7 @@ npx reduxapi make:offline Order -u https://api.example.com
 
 #### 🚀 DevOps & Cloud :
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,linux" alt="DevOps" />
+  <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,linux" alt="DevOps" />
 </p>
 
 #### Tools :
