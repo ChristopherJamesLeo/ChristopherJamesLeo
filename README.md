@@ -160,11 +160,15 @@ npx reduxapi make:offline Order -u https://api.example.com
 #### 🚀 DevOps & Cloud :
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,linux" alt="DevOps" />
+
 </p>
 
 #### Tools :
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma,canva,obsidian" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma" alt="Tools" />
+  <a href="https://dbdiagram.io/d" target="_blank">
+  <img src="https://img.shields.io/badge/dbdiagram.io-ER_Diagram-2EA44F?style=for-the-badge&logo=postgresql&logoColor=white" alt="dbdiagram.io" />
+</a>
 </p>
 <br/>
 
